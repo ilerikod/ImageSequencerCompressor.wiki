@@ -5,14 +5,14 @@ Welcome to the Wiki for Image Sequencer Compressor, a Python tool designed to au
 > ## 1.  Setting Up:
 > Ensure Python is installed on your system.
 > Download ImageSequencerCompressor.py from the GitHub repository.
-> Running the Application:
 
-> ## 2. Place the script in the root directory where you want to start the image search.
+> ## 2.Running the Application:
+> Place the script in the root directory where you want to start the image search.
 > Open the command line and navigate to the script's directory.
 > Run the script using python ImageSequencerCompressor.py.
-> Understanding the Process:
 
-> ## 3. The script scans all subdirectories for image sequences.
+> ## 3. Understanding the Process:
+>The script scans all subdirectories for image sequences.
 > It compresses more than ten sequential images in a folder into a ZIP file.
 > All images except the first in each sequence are deleted post-compression.
 
